@@ -1,0 +1,9 @@
+date,sku,product,channel,units,net_revenue_inr,on_hand_units
+2026-05-01,MG250,Mango Ginger 250ml,D2C,42,6510,460
+2026-05-01,BH250,Berry Hibiscus 250ml,Marketplace,31,4720,330
+2026-05-01,LT250,Lemon Tulsi 250ml,Retail,28,4200,84
+2026-05-01,PO250,Peach Oolong 250ml,D2C,23,3450,126
+2026-05-02,MG250,Mango Ginger 250ml,Marketplace,47,7290,413
+2026-05-02,BH250,Berry Hibiscus 250ml,D2C,36,5480,294
+2026-05-02,LT250,Lemon Tulsi 250ml,D2C,30,4500,54
+2026-05-02,PO250,Peach Oolong 250ml,Retail,25,3750,101
